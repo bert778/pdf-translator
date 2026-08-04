@@ -1,0 +1,70 @@
+ <!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width,initial-scale=1">
+
+<title>PDF翻译阅读器</title>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+<style>
+body{
+font-family:sans-serif;
+padding:20px;
+}
+
+canvas{
+max-width:100%;
+}
+
+#text{
+margin-top:20px;
+white-space:pre-wrap;
+}
+
+</style>
+
+</head>
+
+
+<body>
+
+<h2>📖 PDF日文翻译阅读器</h2>
+
+
+<input id="file" type="file" accept="application/pdf">
+
+
+<button onclick="loadPDF()">
+开始读取
+</button>
+
+
+<div id="page"></div>
+
+
+<h3>识别文字</h3>
+
+<div id="text">
+等待...
+</div>
+
+
+<h3>中文翻译</h3>
+
+<div id="cn">
+等待...
+</div>
+
+
+
+<script src="app.js"></script>
+
+
+</body>
+
+</html>
