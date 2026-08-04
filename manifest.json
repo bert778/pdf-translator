@@ -1,0 +1,13 @@
+{
+"name":"日文PDF翻译阅读器",
+
+"short_name":"PDF翻译",
+
+"display":"standalone",
+
+"start_url":"./",
+
+"background_color":"#ffffff",
+
+"theme_color":"#000000"
+}
